@@ -1,0 +1,12 @@
+{
+  "name": "LingoGem",
+  "description": "A professional AI-powered language translator with voice input and text-to-speech capabilities, powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Translation",
+    "Voice Recognition",
+    "Text to Speech"
+  ]
+}
